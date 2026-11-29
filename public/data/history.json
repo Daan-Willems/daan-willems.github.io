@@ -1,5 +1,5 @@
 {
-  "backfilledAt": "2026-11-29T07:14:53.253Z",
+  "backfilledAt": "2026-11-29T20:26:06.019Z",
   "note": "Daily series reconstructed from git history. Instagram starts 2026-09-15 -- earlier values are a stalled fetch, not a flat trend.",
   "series": [
     {
@@ -2152,11 +2152,12 @@
     },
     {
       "date": "2026-11-29",
-      "youtubeViews": 8472482,
+      "youtubeViews": 8476216,
       "youtubeSubscribers": 46800,
-      "tiktokFollowers": 141200,
-      "instagramFollowers": 171977,
-      "instagramViews": 104178123
+      "tiktokFollowers": 141300,
+      "instagramFollowers": 172034,
+      "instagramViews": 104370781,
+      "instagramViewsBasis": "graph"
     }
   ]
 }
