@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T02:26:14.168Z",
+  "generatedAt": "2026-12-08T18:55:11.596Z",
   "status": "ok",
-  "lastFetchedAt": "2026-12-08T02:26:10.657Z",
+  "lastFetchedAt": "2026-12-08T18:55:08.684Z",
   "handle": "daanwillemsautomotive",
   "profile": {
     "uniqueId": "daanwillemsautomotive",
@@ -13,11 +13,11 @@
     "url": "https://www.tiktok.com/@daanwillemsautomotive"
   },
   "stats": {
-    "followerCount": 143500,
+    "followerCount": 143600,
     "followingCount": 17,
     "heartCount": 3000000,
-    "videoCount": 164
+    "videoCount": 165
   },
   "videos": [],
-  "lastSuccessAt": "2026-12-08T02:26:10.657Z"
+  "lastSuccessAt": "2026-12-08T18:55:08.684Z"
 }
