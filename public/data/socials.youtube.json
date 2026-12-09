@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T03:40:01.967Z",
+  "generatedAt": "2026-12-09T20:43:34.704Z",
   "status": "ok",
-  "lastFetchedAt": "2026-12-09T03:39:59.700Z",
+  "lastFetchedAt": "2026-12-09T20:43:32.092Z",
   "collabs": {
     "videoCount": 23,
-    "viewCount": 1918798,
-    "likeCount": 31299
+    "viewCount": 1922236,
+    "likeCount": 31330
   },
   "channel": {
     "id": "UC0ubM_L6ISEgqr5SJfI8XTA",
@@ -13,12 +13,23 @@
     "description": "Backstage content @ DWA",
     "customUrl": "@daanwillemsautomotive",
     "thumbnail": "/images/socials/avatars/youtube.jpg",
-    "subscriberCount": 49100,
-    "videoCount": 112,
-    "viewCount": 8880382,
+    "subscriberCount": 49200,
+    "videoCount": 113,
+    "viewCount": 8914097,
     "bannerUrl": "https://yt3.googleusercontent.com/n2yJgGUAPlCi5Zv5tB6NflWMNyuRXIEj7dM30IeQ6BDW0nnUjOXbABuj4qIPUmtBr8InSej5"
   },
   "latest": [
+    {
+      "id": "rWpl1n0TGNw",
+      "url": "https://www.youtube.com/watch?v=rWpl1n0TGNw",
+      "title": "AANRIJDING Daan UPDATE?! + Moeilijke Klant!! // Vlog #86",
+      "description": "Welkom op het officiele Youtube-kanaal van Daan Willems! Krijg een unieke kijk in het werk en privéleven van Daan Willems.",
+      "publishedAt": "2026-12-09T16:00:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/rWpl1n0TGNw/maxresdefault.jpg",
+      "viewCount": 21792,
+      "likeCount": 415,
+      "durationSec": 1185
+    },
     {
       "id": "Hr-R1PPQjeo",
       "url": "https://www.youtube.com/watch?v=Hr-R1PPQjeo",
@@ -26,8 +37,8 @@
       "description": "Welkom op het officiele Youtube-kanaal van Daan Willems! Krijg een unieke kijk in het werk en privéleven van Daan Willems.",
       "publishedAt": "2026-12-06T10:00:27Z",
       "thumbnail": "https://i.ytimg.com/vi/Hr-R1PPQjeo/maxresdefault.jpg",
-      "viewCount": 99045,
-      "likeCount": 927,
+      "viewCount": 104493,
+      "likeCount": 955,
       "durationSec": 2305
     },
     {
@@ -37,8 +48,8 @@
       "description": "Welkom op het officiele Youtube-kanaal van Daan Willems! Krijg een unieke kijk in het werk en privéleven van Daan Willems.",
       "publishedAt": "2026-12-02T16:00:14Z",
       "thumbnail": "https://i.ytimg.com/vi/JJ8oxOizKgg/maxresdefault.jpg",
-      "viewCount": 92626,
-      "likeCount": 939,
+      "viewCount": 93903,
+      "likeCount": 947,
       "durationSec": 1297
     },
     {
@@ -48,8 +59,8 @@
       "description": "Welkom op het officiële Youtube-kanaal van Daan Willems! Krijg een unieke kijk in het werk en privéleven van Daan Willems.",
       "publishedAt": "2026-11-29T10:00:01Z",
       "thumbnail": "https://i.ytimg.com/vi/GeHUkuCsmaE/maxresdefault.jpg",
-      "viewCount": 74473,
-      "likeCount": 753,
+      "viewCount": 75165,
+      "likeCount": 761,
       "durationSec": 1420
     },
     {
@@ -59,8 +70,8 @@
       "description": "Welkom op het officiele Youtube-kanaal van Daan Willems! Krijg een unieke kijk in het werk en privéleven van Daan Willems.",
       "publishedAt": "2026-11-25T16:00:21Z",
       "thumbnail": "https://i.ytimg.com/vi/_JQi2l1W-sE/maxresdefault.jpg",
-      "viewCount": 66192,
-      "likeCount": 934,
+      "viewCount": 66803,
+      "likeCount": 940,
       "durationSec": 1131
     },
     {
@@ -70,20 +81,9 @@
       "description": "Welkom op het officiele Youtube-kanaal van Daan Willems! Krijg een unieke kijk in het werk en privéleven van Daan Willems.",
       "publishedAt": "2026-11-22T10:00:08Z",
       "thumbnail": "https://i.ytimg.com/vi/RNe-hRcA5Wo/maxresdefault.jpg",
-      "viewCount": 42010,
-      "likeCount": 491,
+      "viewCount": 42253,
+      "likeCount": 496,
       "durationSec": 1437
-    },
-    {
-      "id": "RcxJsRvxFds",
-      "url": "https://www.youtube.com/watch?v=RcxJsRvxFds",
-      "title": "KOMT ER EEN GROTE VERANDERING?! + NIEUWE VOORRAAD OPHALEN // VLOG #80",
-      "description": "Welkom op het officiele Youtube-kanaal van Daan Willems! Krijg een unieke kijk in het werk en privéleven van Daan Willems.",
-      "publishedAt": "2026-11-18T16:00:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/RcxJsRvxFds/maxresdefault.jpg",
-      "viewCount": 66885,
-      "likeCount": 543,
-      "durationSec": 1222
     }
   ],
   "top": [
@@ -94,7 +94,7 @@
       "description": "DAAN WILLEMS AUTOMOTIVE In- en verkoop occasions Detailen Reparatie & onderhoud Bekijk aanbod ...",
       "publishedAt": "2026-03-09T17:26:22Z",
       "thumbnail": "https://i.ytimg.com/vi/9vBJKYhhptM/maxresdefault.jpg",
-      "viewCount": 230765,
+      "viewCount": 230938,
       "likeCount": 4601,
       "durationSec": 713
     },
@@ -105,7 +105,7 @@
       "description": "DAAN WILLEMS AUTOMOTIVE In- en verkoop occasions Detailen Reparatie & onderhoud CAMERAMAN + ...",
       "publishedAt": "2026-03-29T09:20:30Z",
       "thumbnail": "https://i.ytimg.com/vi/AB2L1OJD_PA/maxresdefault.jpg",
-      "viewCount": 187506,
+      "viewCount": 187798,
       "likeCount": 2321,
       "durationSec": 1201
     },
@@ -116,7 +116,7 @@
       "description": "Abonneer voor meer backstage content @ Daan Willems Automotive Emblemen Oeteldonk ...",
       "publishedAt": "2025-12-07T08:00:35Z",
       "thumbnail": "https://i.ytimg.com/vi/N2Mr3ddlArc/maxresdefault.jpg",
-      "viewCount": 174105,
+      "viewCount": 174173,
       "likeCount": 4138,
       "durationSec": 858
     },
@@ -127,7 +127,7 @@
       "description": "DAAN WILLEMS AUTOMOTIVE In- en verkoop occasions Detailen Reparatie & onderhoud editor + camera man ...",
       "publishedAt": "2026-02-22T09:45:55Z",
       "thumbnail": "https://i.ytimg.com/vi/D1e3PYe0t4A/maxresdefault.jpg",
-      "viewCount": 175071,
+      "viewCount": 175146,
       "likeCount": 2497,
       "durationSec": 711
     },
@@ -138,7 +138,7 @@
       "description": "DAAN WILLEMS AUTOMOTIVE In- en verkoop occasions Detailen Reparatie & onderhoud Cameraman ...",
       "publishedAt": "2026-04-05T06:45:03Z",
       "thumbnail": "https://i.ytimg.com/vi/wm0R5AMYmig/maxresdefault.jpg",
-      "viewCount": 158296,
+      "viewCount": 158400,
       "likeCount": 3123,
       "durationSec": 1626
     },
@@ -149,10 +149,10 @@
       "description": "DAAN WILLEMS AUTOMOTIVE In- en verkoop occasions Detailen Reparatie & onderhoud CAMERA MAN PLUS ...",
       "publishedAt": "2026-05-13T15:38:57Z",
       "thumbnail": "https://i.ytimg.com/vi/YZpn2Awy3pY/maxresdefault.jpg",
-      "viewCount": 152325,
+      "viewCount": 152370,
       "likeCount": 2448,
       "durationSec": 1125
     }
   ],
-  "lastSuccessAt": "2026-12-09T03:39:59.700Z"
+  "lastSuccessAt": "2026-12-09T20:43:32.092Z"
 }
