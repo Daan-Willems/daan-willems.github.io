@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T23:35:22.953Z",
+  "generatedAt": "2026-12-11T15:51:04.313Z",
   "status": "ok",
-  "lastFetchedAt": "2026-12-10T23:34:06.507Z",
+  "lastFetchedAt": "2026-12-11T15:49:18.700Z",
   "handle": "daanwillemsautomotive",
-  "lastSuccessAt": "2026-12-10T23:35:22.145Z",
+  "lastSuccessAt": "2026-12-11T15:51:03.864Z",
   "profile": {
     "userId": "17841453126941593",
     "username": "daanwillemsautomotive",
@@ -18,32 +18,32 @@
     "url": "https://www.instagram.com/daanwillemsautomotive/"
   },
   "stats": {
-    "followerCount": 173852,
+    "followerCount": 173895,
     "followingCount": 56,
-    "mediaCount": 197,
-    "totalPlays": 108198270,
-    "totalLikes": 2099119,
-    "totalComments": 21873,
-    "sampledPostCount": 177,
-    "ownedPostCount": 162,
+    "mediaCount": 198,
+    "totalPlays": 108370990,
+    "totalLikes": 2102039,
+    "totalComments": 21899,
+    "sampledPostCount": 178,
+    "ownedPostCount": 163,
     "collabPostCount": 15,
-    "collabViews": 6936246,
+    "collabViews": 6936610,
     "sampleComplete": true,
     "source": "graph",
-    "avgViewsPerPost": 611290,
-    "avgLikesPerPost": 11859,
-    "engagementPerFollower": 6.89,
+    "avgViewsPerPost": 608826,
+    "avgLikesPerPost": 11809,
+    "engagementPerFollower": 6.86,
     "engagementPerView": 1.96,
     "postsPerWeek": 3,
-    "sampleSpanDays": 418,
+    "sampleSpanDays": 419,
     "last30Days": {
-      "posts": 13,
-      "views": 5429668
+      "posts": 14,
+      "views": 5533944
     },
     "topPost": {
       "url": "https://www.instagram.com/reel/DcYOlgeoWdA/",
-      "viewCount": 6212680,
-      "likeCount": 11392,
+      "viewCount": 6212812,
+      "likeCount": 11393,
       "publishedAt": "2026-08-23T10:03:38.000Z"
     }
   },
@@ -487,9 +487,26 @@
       "date": "2026-12-10",
       "followers": 173852,
       "views": 108198270
+    },
+    {
+      "date": "2026-12-11",
+      "followers": 173895,
+      "views": 108370990
     }
   ],
   "posts": [
+    {
+      "id": "Dgzknh5IVgH",
+      "shortcode": "Dgzknh5IVgH",
+      "url": "https://www.instagram.com/reel/Dgzknh5IVgH/",
+      "type": "reel",
+      "publishedAt": "2026-12-11T11:01:30.000Z",
+      "thumbnail": "/images/socials/ig-posts/Dgzknh5IVgH.jpg",
+      "caption": "Nieuwe emblemen voor carnaval 27❗️\n\nTe bestellen via de link in bio🔗\n\nZorg dat je er snel bij bent beperkte voorraad leverbaar. \n\n#daanwillemsautomotive #humor #reel #linkinbio",
+      "likeCount": 959,
+      "commentCount": 7,
+      "viewCount": 55422
+    },
     {
       "id": "DgxpGUBoVUv",
       "shortcode": "DgxpGUBoVUv",
@@ -498,9 +515,9 @@
       "publishedAt": "2026-12-10T17:02:19.000Z",
       "thumbnail": "/images/socials/ig-posts/DgxpGUBoVUv.jpg",
       "caption": "Niet de vraag of maar wanneer hij wereld kampioen wordt. \n\nDit wil je niet missen… 👀🔥\nDe volledige video staat nu op ons YouTube-kanaal! 🎥\n\nCheck de link in bio 🔗\n\n#daanwillemsautomotive #auto #reel #linkinbio",
-      "likeCount": 1003,
-      "commentCount": 2,
-      "viewCount": 75515
+      "likeCount": 1274,
+      "commentCount": 4,
+      "viewCount": 98188
     },
     {
       "id": "Dgsi3raNbat",
@@ -510,9 +527,9 @@
       "publishedAt": "2026-12-08T17:31:58.000Z",
       "thumbnail": "/images/socials/ig-posts/Dgsi3raNbat.jpg",
       "caption": "We geven lekker gas🔥❗️\n\nNu te boeken via mail in de bio 📩\nBoekingen@daanwillems.com 📩\n\nEn te beluisteren via Spotify via link in bio🎶\n\n#daanwillemsautomotive #auto #reel #bio #linkinbio",
-      "likeCount": 3977,
-      "commentCount": 63,
-      "viewCount": 225544
+      "likeCount": 4050,
+      "commentCount": 64,
+      "viewCount": 229776
     },
     {
       "id": "DgnO92JoO3y",
@@ -522,9 +539,9 @@
       "publishedAt": "2026-12-06T16:01:21.000Z",
       "thumbnail": "/images/socials/ig-posts/DgnO92JoO3y.jpg",
       "caption": "We waren bij de kampioen graduskraus \n\nMooi om zijn verhaal aan te horen en te zien hoe hij samen met zijn vader en rest van de familie dit voor elkaar weet te boksen. \n\nDe volledige video staat nu op ons YouTube-kanaal! 🎥\n\nCheck de link in bio 🔗\n\n#daanwillemsautomotive #auto #reel #linkinbio",
-      "likeCount": 4286,
-      "commentCount": 32,
-      "viewCount": 320965
+      "likeCount": 4314,
+      "commentCount": 33,
+      "viewCount": 323966
     },
     {
       "id": "DgftOZsBZNi",
@@ -534,9 +551,9 @@
       "publishedAt": "2026-12-03T17:51:57.000Z",
       "thumbnail": "/images/socials/ig-posts/DgftOZsBZNi.jpg",
       "caption": "Gingen wat dingen niet zoals het moest\n\nDe volledige video staat nu op ons YouTube-kanaal! 🎥\n\nCheck de link in bio 🔗\n\n#daanwillemsautomotive #auto #automotive #reel #linkinbio",
-      "likeCount": 2146,
+      "likeCount": 2161,
       "commentCount": 8,
-      "viewCount": 190218
+      "viewCount": 191627
     },
     {
       "id": "DgaXwJII740",
@@ -546,21 +563,9 @@
       "publishedAt": "2026-12-01T16:08:39.000Z",
       "thumbnail": "/images/socials/ig-posts/DgaXwJII740.jpg",
       "caption": "Lieve mensen hij staat online🔥\n\nWE GEVEN LEKKER GAS❗️\n\nBeluister hem nu op spotify🎶\n\nLink in bio🔗\n\n#daanwillemsautomotive #humor #reel #linkinbio",
-      "likeCount": 4802,
+      "likeCount": 4819,
       "commentCount": 123,
-      "viewCount": 476232
-    },
-    {
-      "id": "DgSoqagoxGH",
-      "shortcode": "DgSoqagoxGH",
-      "url": "https://www.instagram.com/reel/DgSoqagoxGH/",
-      "type": "reel",
-      "publishedAt": "2026-11-28T16:03:38.000Z",
-      "thumbnail": "/images/socials/ig-posts/DgSoqagoxGH.jpg",
-      "caption": "Nog een paar dagen lieve mensen 01-12-2026🎶\n\nWe geven lekker gas❗️🤪\n\n#daanwillemsautomotive #humor #reel",
-      "likeCount": 6990,
-      "commentCount": 85,
-      "viewCount": 602349
+      "viewCount": 478488
     }
   ]
 }
