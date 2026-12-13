@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T04:46:37.437Z",
+  "generatedAt": "2026-12-13T22:03:01.745Z",
   "status": "ok",
-  "lastFetchedAt": "2026-12-13T04:46:36.714Z",
+  "lastFetchedAt": "2026-12-13T22:03:00.625Z",
   "handle": "daanwillemsautomotive",
   "profile": {
     "uniqueId": "daanwillemsautomotive",
@@ -19,5 +19,5 @@
     "videoCount": 168
   },
   "videos": [],
-  "lastSuccessAt": "2026-12-13T04:46:36.714Z"
+  "lastSuccessAt": "2026-12-13T22:03:00.625Z"
 }
