@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T05:34:38.053Z",
+  "generatedAt": "2026-12-19T12:38:15.158Z",
   "status": "ok",
-  "lastFetchedAt": "2026-12-19T05:34:37.299Z",
+  "lastFetchedAt": "2026-12-19T12:38:13.644Z",
   "handle": "daanwillemsautomotive",
   "profile": {
     "uniqueId": "daanwillemsautomotive",
@@ -16,8 +16,8 @@
     "followerCount": 144500,
     "followingCount": 18,
     "heartCount": 3000000,
-    "videoCount": 170
+    "videoCount": 171
   },
   "videos": [],
-  "lastSuccessAt": "2026-12-19T05:34:37.299Z"
+  "lastSuccessAt": "2026-12-19T12:38:13.644Z"
 }
