@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T12:44:02.528Z",
-  "status": "ok",
+  "generatedAt": "2026-12-20T21:50:34.118Z",
+  "status": "stale",
   "lastFetchedAt": "2026-12-20T12:44:01.959Z",
   "handle": "daanwillemsautomotive",
   "profile": {
@@ -19,5 +19,7 @@
     "videoCount": 171
   },
   "videos": [],
-  "lastSuccessAt": "2026-12-20T12:44:01.959Z"
+  "lastSuccessAt": "2026-12-20T12:44:01.959Z",
+  "lastError": "TikTok: data blob not found (format may have changed)",
+  "lastErrorAt": "2026-12-20T21:50:33.619Z"
 }
