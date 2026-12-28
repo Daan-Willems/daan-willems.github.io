@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T22:40:58.633Z",
+  "generatedAt": "2026-12-28T07:27:46.315Z",
   "status": "ok",
-  "lastFetchedAt": "2026-12-27T22:39:52.589Z",
+  "lastFetchedAt": "2026-12-28T07:26:23.230Z",
   "handle": "daanwillemsautomotive",
-  "lastSuccessAt": "2026-12-27T22:40:58.266Z",
+  "lastSuccessAt": "2026-12-28T07:27:45.782Z",
   "profile": {
     "userId": "17841453126941593",
     "username": "daanwillemsautomotive",
@@ -18,31 +18,31 @@
     "url": "https://www.instagram.com/daanwillemsautomotive/"
   },
   "stats": {
-    "followerCount": 174921,
+    "followerCount": 174919,
     "followingCount": 61,
     "mediaCount": 208,
-    "totalPlays": 111581050,
-    "totalLikes": 2149462,
-    "totalComments": 22456,
+    "totalPlays": 111601542,
+    "totalLikes": 2149733,
+    "totalComments": 22459,
     "sampledPostCount": 186,
     "ownedPostCount": 171,
     "collabPostCount": 15,
-    "collabViews": 6945920,
+    "collabViews": 6945998,
     "sampleComplete": true,
     "source": "graph",
-    "avgViewsPerPost": 599898,
-    "avgLikesPerPost": 11556,
+    "avgViewsPerPost": 600008,
+    "avgLikesPerPost": 11558,
     "engagementPerFollower": 6.68,
     "engagementPerView": 1.95,
     "postsPerWeek": 3,
     "sampleSpanDays": 435,
     "last30Days": {
       "posts": 15,
-      "views": 3524887
+      "views": 3537122
     },
     "topPost": {
       "url": "https://www.instagram.com/reel/DcYOlgeoWdA/",
-      "viewCount": 6216495,
+      "viewCount": 6216498,
       "likeCount": 11410,
       "publishedAt": "2026-08-23T10:03:38.000Z"
     }
@@ -572,6 +572,11 @@
       "date": "2026-12-27",
       "followers": 174921,
       "views": 111581050
+    },
+    {
+      "date": "2026-12-28",
+      "followers": 174919,
+      "views": 111601542
     }
   ],
   "posts": [
@@ -583,9 +588,9 @@
       "publishedAt": "2026-12-27T17:01:36.000Z",
       "thumbnail": "/images/socials/ig-posts/DhdahmLozJ0.jpg",
       "caption": "Voor jullie staat klaar een extra lange uitzending op ons YouTube kanaal, van alle mooie momenten die we samen afgelopen jaar hebben mee gemaakt❗️\n\nDit wil je niet missen… 👀🔥\nDe volledige video staat nu op ons YouTube-kanaal! 🎥\n\nCheck de link in bio 🔗\n\n#daanwillemsautomotive #auto #reel #humor #linkinbio",
-      "likeCount": 825,
+      "likeCount": 926,
       "commentCount": 6,
-      "viewCount": 56948
+      "viewCount": 65505
     },
     {
       "id": "DhXoHM1oZER",
@@ -595,9 +600,9 @@
       "publishedAt": "2026-12-25T11:05:10.000Z",
       "thumbnail": "/images/socials/ig-posts/DhXoHM1oZER.jpg",
       "caption": "Heel geloofwaardig wel👀\n\n#daanwillemsautomotive #reel #humor #shorts",
-      "likeCount": 1346,
+      "likeCount": 1357,
       "commentCount": 21,
-      "viewCount": 138814
+      "viewCount": 139619
     },
     {
       "id": "DhQbpsdIys9",
@@ -607,9 +612,9 @@
       "publishedAt": "2026-12-22T16:01:14.000Z",
       "thumbnail": "/images/socials/ig-posts/DhQbpsdIys9.jpg",
       "caption": "Geweldige dag was dit zeg heerlijk❤️\n\nVoor de mensen die nog niet de volledige video hebben gezien, staat op YouTube. Via link in bio🔗\n\n#daanwillemsautomotive #ramkast #reel #humor #linkinbio",
-      "likeCount": 1101,
+      "likeCount": 1105,
       "commentCount": 17,
-      "viewCount": 110295
+      "viewCount": 110929
     },
     {
       "id": "DhLSHiIoAM_",
@@ -619,9 +624,9 @@
       "publishedAt": "2026-12-20T16:01:30.000Z",
       "thumbnail": "/images/socials/ig-posts/DhLSHiIoAM_.jpg",
       "caption": "Wij gingen langs bij niemand minder dan de prachtige gasten van ramkastdb ongelofelijk mooi om te zien en mee te maken. Diep diep en diep respect. \n\nOnze grote vriend giovannie_st_atisn gaf ons een perfecte training en wat hebben we met hem gelachen. \n\nDit wil je niet missen… 👀🔥\nDe volledige video staat nu op ons YouTube-kanaal! 🎥\n\nCheck de link in bio 🔗\n\n#daanwillemsautomotive #ramkastdb #reel #shorts #linkinbio",
-      "likeCount": 1287,
+      "likeCount": 1291,
       "commentCount": 21,
-      "viewCount": 112708
+      "viewCount": 113078
     },
     {
       "id": "DhILuNEIQNu",
@@ -631,9 +636,9 @@
       "publishedAt": "2026-12-19T11:08:25.000Z",
       "thumbnail": "/images/socials/ig-posts/DhILuNEIQNu.jpg",
       "caption": "Deh vulkaan kende da \n\n#daanwillemsautomotive #humor #reel #shorts",
-      "likeCount": 2342,
+      "likeCount": 2347,
       "commentCount": 24,
-      "viewCount": 278467
+      "viewCount": 278714
     },
     {
       "id": "Dg94VAFojgD",
@@ -643,9 +648,9 @@
       "publishedAt": "2026-12-15T11:05:58.000Z",
       "thumbnail": "/images/socials/ig-posts/Dg94VAFojgD.jpg",
       "caption": "Wij zijn even langs geweest bij onze grote vriend, peterschalkk van apmcustomsofficial die ons gaat helpen met een abnormale dikke wrap❗️\n\nDit wil je niet missen… 👀🔥\nDe volledige video staat nu op ons YouTube-kanaal! 🎥\n\nCheck de link in bio 🔗\n\n#daanwillemsautomotive #auto #automotive #youtube #linkinbio",
-      "likeCount": 1680,
+      "likeCount": 1687,
       "commentCount": 9,
-      "viewCount": 126350
+      "viewCount": 126704
     }
   ]
 }
